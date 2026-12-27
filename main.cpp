@@ -848,7 +848,7 @@ int main(int argc, char** argv)
             }
         }
 
-       // cup= way too fast so slow down
+       // cpu= way too fast so slow down
         auto currentTime = std::chrono::high_resolution_clock::now();
         float dt = std::chrono::duration<float, std::chrono::milliseconds::period>(currentTime - lastCycleTime).count();
 
