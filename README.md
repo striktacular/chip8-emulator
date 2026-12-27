@@ -4,6 +4,8 @@ A CHIP-8 emulator written in C++ with SFML for graphics and input.
 
 I followed Austin Morlan's tutorial, [Building a CHIP-8 Emulator](https://austinmorlan.com/posts/chip8_emulator/), and used SFML for the window because I'm comfortable with it.
 
+you will many personalized comments in there , i put them there to document as i learnt the cip8 working
+
 **Note:** there is no sound. The sound timer counts down, but nothing is played.
 
 ## Images
