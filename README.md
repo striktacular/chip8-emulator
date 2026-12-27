@@ -1,0 +1,45 @@
+# CHIP-8 Emulator
+
+A CHIP-8 emulator written in C++ with SFML for graphics and input.
+
+I followed Austin Morlan's tutorial, [Building a CHIP-8 Emulator](https://austinmorlan.com/posts/chip8_emulator/), and used SFML for the window because I'm comfortable with it.
+
+**Note:** there is no sound. The sound timer counts down, but nothing is played.
+
+## Images
+
+<!-- Put screenshots in a folder called images, then uncomment these lines -->
+<!-- ![Running a game](images/screenshot1.png) -->
+
+## Requirements
+
+- A C++17 compiler (for example `g++`)
+- CMake 3.20 or newer
+- SFML 3 (System, Window, Graphics, Audio and Network modules)
+
+## Compile
+
+```bash
+cmake -S . -B build
+cmake --build build
+```
+
+## Run
+
+```bash
+./build/demo <delay-in-ms> <path-to-rom>
+```
+
+For example: `./build/demo 2 roms/test.ch8`. A larger delay runs slower. ROMs are not included.
+
+## Controls
+
+The CHIP-8 keypad is mapped to the left side of the keyboard. Press `Esc` to quit.
+
+```
+CHIP-8        Keyboard
+1 2 3 C       1 2 3 4
+4 5 6 D       Q W E R
+7 8 9 E       A S D F
+A 0 B F       Z X C V
+```
