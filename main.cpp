@@ -62,7 +62,7 @@ public:
 
 
 
-	typedef void (Chip8::*Chip8Func)(); // just a aliad we made
+	typedef void (Chip8::*Chip8Func)(); // just a alias we made
 	//a pointer to a function inside Chip8 that takes no arguments and returns void
 
 	Chip8Func table[0xF + 1];
