@@ -17,10 +17,10 @@ I followed Austin Morlan's tutorial, [Building a CHIP-8 Emulator](https://austin
 - SFML 3 (System, Window, Graphics, Audio and Network modules)
 
 ## Compile
-
+[i compiled this on fedora, dont know about windows sorry]
 ```bash
-cmake -S . -B build
-cmake --build build
+cmake -B build -DCMAKE_PREFIX_PATH=$HOME/sfml                                      40s 16:32:25
+cmake --build build -j$(nproc)
 ```
 
 ## Run
