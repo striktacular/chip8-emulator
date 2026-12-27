@@ -7,9 +7,8 @@ I followed Austin Morlan's tutorial, [Building a CHIP-8 Emulator](https://austin
 **Note:** there is no sound. The sound timer counts down, but nothing is played.
 
 ## Images
+<img width="1476" height="778" alt="image" src="https://github.com/user-attachments/assets/0009d3d6-531c-4ac1-83ed-bd6d462e90c0" />
 
-<!-- Put screenshots in a folder called images, then uncomment these lines -->
-<!-- ![Running a game](images/screenshot1.png) -->
 
 ## Requirements
 
